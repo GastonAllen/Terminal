@@ -1,0 +1,133 @@
+export const SP500_SECTORS = [
+  { sector: 'Technology', weight: 29.8, change: 1.42,
+    stocks: [
+      { t: 'AAPL', p: 0.61 }, { t: 'MSFT', p: -0.67 }, { t: 'NVDA', p: 2.59 },
+      { t: 'GOOGL', p: 1.21 }, { t: 'META', p: 0.84 }, { t: 'AVGO', p: 1.95 },
+      { t: 'ORCL', p: -0.42 }, { t: 'CRM', p: 0.58 }, { t: 'ADBE', p: -1.12 },
+    ]},
+  { sector: 'Healthcare', weight: 12.4, change: 0.21,
+    stocks: [
+      { t: 'LLY', p: 1.84 }, { t: 'UNH', p: -0.32 }, { t: 'JNJ', p: 0.18 },
+      { t: 'MRK', p: 0.92 }, { t: 'ABBV', p: 0.45 }, { t: 'PFE', p: -1.21 },
+    ]},
+  { sector: 'Financials', weight: 13.1, change: 0.74,
+    stocks: [
+      { t: 'BRK.B', p: 0.30 }, { t: 'JPM', p: 1.15 }, { t: 'V', p: 0.28 },
+      { t: 'MA', p: 0.51 }, { t: 'BAC', p: 1.42 }, { t: 'WFC', p: 0.88 },
+    ]},
+  { sector: 'Consumer Disc.', weight: 10.2, change: -0.42,
+    stocks: [
+      { t: 'AMZN', p: -0.21 }, { t: 'TSLA', p: -2.18 }, { t: 'HD', p: 0.34 },
+      { t: 'MCD', p: -0.11 }, { t: 'NKE', p: -1.82 }, { t: 'BKNG', p: 0.62 },
+    ]},
+  { sector: 'Communication', weight: 8.6, change: 0.94,
+    stocks: [
+      { t: 'NFLX', p: 1.42 }, { t: 'DIS', p: 0.81 }, { t: 'CMCSA', p: -0.22 },
+      { t: 'T', p: 0.18 }, { t: 'VZ', p: -0.45 },
+    ]},
+  { sector: 'Industrials', weight: 8.4, change: 0.15,
+    stocks: [
+      { t: 'CAT', p: 0.62 }, { t: 'BA', p: -1.42 }, { t: 'GE', p: 0.84 },
+      { t: 'HON', p: 0.21 }, { t: 'UPS', p: -0.58 }, { t: 'RTX', p: 0.42 },
+    ]},
+  { sector: 'Consumer Stap.', weight: 6.1, change: -0.11,
+    stocks: [
+      { t: 'WMT', p: 0.34 }, { t: 'PG', p: -0.21 }, { t: 'COST', p: 0.62 },
+      { t: 'KO', p: -0.18 }, { t: 'PEP', p: -0.42 },
+    ]},
+  { sector: 'Energy', weight: 4.2, change: 1.82,
+    stocks: [
+      { t: 'XOM', p: 1.95 }, { t: 'CVX', p: 1.42 }, { t: 'COP', p: 2.21 },
+      { t: 'EOG', p: 1.84 }, { t: 'SLB', p: 1.58 },
+    ]},
+  { sector: 'Utilities', weight: 2.4, change: -0.35,
+    stocks: [
+      { t: 'NEE', p: -0.58 }, { t: 'SO', p: -0.21 }, { t: 'DUK', p: -0.31 },
+    ]},
+  { sector: 'Real Estate', weight: 2.3, change: -0.62,
+    stocks: [
+      { t: 'PLD', p: -0.84 }, { t: 'AMT', p: -0.42 }, { t: 'EQIX', p: -0.31 },
+    ]},
+  { sector: 'Materials', weight: 2.5, change: 0.42,
+    stocks: [
+      { t: 'LIN', p: 0.62 }, { t: 'SHW', p: 0.18 }, { t: 'APD', p: 0.31 },
+    ]},
+];
+
+export const ECONOMIC_CALENDAR = [
+  { date: '2026-05-04', time: '08:30', country: 'US', event: 'Non-Farm Payrolls', impact: 'high', forecast: '+185K', prev: '+175K', actual: null },
+  { date: '2026-05-04', time: '08:30', country: 'US', event: 'Unemployment Rate', impact: 'high', forecast: '3.8%', prev: '3.9%', actual: null },
+  { date: '2026-05-04', time: '08:30', country: 'US', event: 'Average Hourly Earnings MoM', impact: 'medium', forecast: '0.3%', prev: '0.3%', actual: null },
+  { date: '2026-05-05', time: '10:00', country: 'US', event: 'ISM Services PMI', impact: 'high', forecast: '52.8', prev: '51.4', actual: null },
+  { date: '2026-05-07', time: '14:00', country: 'US', event: 'FOMC Meeting Decision', impact: 'high', forecast: '5.25-5.50%', prev: '5.25-5.50%', actual: null },
+  { date: '2026-05-07', time: '14:30', country: 'US', event: 'FOMC Press Conference', impact: 'high', forecast: '—', prev: '—', actual: null },
+  { date: '2026-05-08', time: '08:30', country: 'US', event: 'Initial Jobless Claims', impact: 'medium', forecast: '215K', prev: '208K', actual: null },
+  { date: '2026-05-10', time: '08:30', country: 'US', event: 'CPI YoY', impact: 'high', forecast: '3.1%', prev: '3.2%', actual: null },
+  { date: '2026-05-10', time: '08:30', country: 'US', event: 'Core CPI YoY', impact: 'high', forecast: '3.7%', prev: '3.8%', actual: null },
+  { date: '2026-05-12', time: '08:30', country: 'US', event: 'PPI MoM', impact: 'medium', forecast: '0.2%', prev: '0.2%', actual: null },
+  { date: '2026-05-15', time: '08:30', country: 'US', event: 'Retail Sales MoM', impact: 'high', forecast: '0.4%', prev: '0.7%', actual: null },
+  { date: '2026-05-15', time: '08:30', country: 'EZ', event: 'Eurozone GDP QoQ', impact: 'high', forecast: '0.3%', prev: '0.3%', actual: null },
+];
+
+export const EARNINGS_CALENDAR = [
+  { date: '2026-05-02', ticker: 'AAPL', name: 'Apple Inc.', time: 'AMC', epsEst: 1.50, epsPrev: 1.46, revEst: '90.1B', mkCap: '2.91T' },
+  { date: '2026-05-02', ticker: 'AMZN', name: 'Amazon', time: 'AMC', epsEst: 0.83, epsPrev: 0.31, revEst: '142.6B', mkCap: '1.85T' },
+  { date: '2026-05-03', ticker: 'BRK.B', name: 'Berkshire', time: 'BMO', epsEst: 5.91, epsPrev: 5.21, revEst: '88.2B', mkCap: '870B' },
+  { date: '2026-05-06', ticker: 'PLTR', name: 'Palantir', time: 'AMC', epsEst: 0.08, epsPrev: 0.08, revEst: '624M', mkCap: '52B' },
+  { date: '2026-05-07', ticker: 'DIS', name: 'Disney', time: 'BMO', epsEst: 1.12, epsPrev: 0.69, revEst: '22.1B', mkCap: '184B' },
+  { date: '2026-05-07', ticker: 'UBER', name: 'Uber', time: 'BMO', epsEst: 0.22, epsPrev: 0.32, revEst: '10.1B', mkCap: '152B' },
+  { date: '2026-05-08', ticker: 'SHOP', name: 'Shopify', time: 'BMO', epsEst: 0.17, epsPrev: 0.20, revEst: '1.85B', mkCap: '95B' },
+  { date: '2026-05-22', ticker: 'NVDA', name: 'NVIDIA', time: 'AMC', epsEst: 5.20, epsPrev: 5.16, revEst: '24.6B', mkCap: '2.15T' },
+];
+
+export const SCREENER_UNIVERSE = [
+  { t: 'AAPL', name: 'Apple Inc.', sec: 'Technology', price: 189.30, mc: 2910, pe: 31.2, pb: 50.1, divY: 0.51, beta: 1.28, eps: 6.07, roe: 1.52, debtEq: 1.95 },
+  { t: 'MSFT', name: 'Microsoft', sec: 'Technology', price: 415.20, mc: 3080, pe: 36.8, pb: 12.4, divY: 0.72, beta: 0.92, eps: 11.28, roe: 0.39, debtEq: 0.31 },
+  { t: 'GOOGL', name: 'Alphabet', sec: 'Communication', price: 178.40, mc: 2200, pe: 26.4, pb: 7.1, divY: 0.0, beta: 1.05, eps: 6.76, roe: 0.27, debtEq: 0.10 },
+  { t: 'NVDA', name: 'NVIDIA', sec: 'Technology', price: 875.40, mc: 2150, pe: 71.8, pb: 51.2, divY: 0.03, beta: 1.68, eps: 12.20, roe: 1.15, debtEq: 0.22 },
+  { t: 'META', name: 'Meta Platforms', sec: 'Communication', price: 482.20, mc: 1230, pe: 28.4, pb: 8.5, divY: 0.41, beta: 1.21, eps: 16.97, roe: 0.34, debtEq: 0.30 },
+  { t: 'AMZN', name: 'Amazon', sec: 'Consumer Disc.', price: 178.20, mc: 1850, pe: 51.2, pb: 8.2, divY: 0.0, beta: 1.18, eps: 3.48, roe: 0.20, debtEq: 0.55 },
+  { t: 'TSLA', name: 'Tesla', sec: 'Consumer Disc.', price: 178.10, mc: 565, pe: 42.8, pb: 8.1, divY: 0.0, beta: 2.31, eps: 4.16, roe: 0.20, debtEq: 0.18 },
+  { t: 'BRK.B', name: 'Berkshire', sec: 'Financials', price: 398.55, mc: 870, pe: 9.4, pb: 1.5, divY: 0.0, beta: 0.85, eps: 42.40, roe: 0.21, debtEq: 0.27 },
+  { t: 'JPM', name: 'JPMorgan', sec: 'Financials', price: 198.50, mc: 580, pe: 11.8, pb: 1.7, divY: 2.32, beta: 1.10, eps: 16.82, roe: 0.16, debtEq: 1.42 },
+  { t: 'V', name: 'Visa Inc.', sec: 'Financials', price: 271.20, mc: 555, pe: 30.2, pb: 13.8, divY: 0.78, beta: 0.94, eps: 8.98, roe: 0.49, debtEq: 0.55 },
+  { t: 'WMT', name: 'Walmart', sec: 'Consumer Stap.', price: 60.20, mc: 485, pe: 27.8, pb: 6.1, divY: 1.42, beta: 0.51, eps: 2.16, roe: 0.21, debtEq: 0.61 },
+  { t: 'XOM', name: 'Exxon Mobil', sec: 'Energy', price: 116.40, mc: 462, pe: 13.2, pb: 2.2, divY: 3.27, beta: 0.87, eps: 8.82, roe: 0.18, debtEq: 0.21 },
+  { t: 'JNJ', name: 'J&J', sec: 'Healthcare', price: 152.10, mc: 366, pe: 25.4, pb: 5.8, divY: 3.18, beta: 0.55, eps: 5.99, roe: 0.27, debtEq: 0.51 },
+  { t: 'LLY', name: 'Eli Lilly', sec: 'Healthcare', price: 782.40, mc: 743, pe: 121.5, pb: 65.2, divY: 0.66, beta: 0.45, eps: 6.44, roe: 0.66, debtEq: 1.95 },
+  { t: 'PG', name: 'P&G', sec: 'Consumer Stap.', price: 165.20, mc: 390, pe: 26.8, pb: 8.1, divY: 2.42, beta: 0.42, eps: 6.16, roe: 0.31, debtEq: 0.61 },
+  { t: 'KO', name: 'Coca-Cola', sec: 'Consumer Stap.', price: 62.40, mc: 268, pe: 25.2, pb: 10.4, divY: 3.10, beta: 0.58, eps: 2.48, roe: 0.41, debtEq: 1.65 },
+];
+
+export const COMPANIES = {
+  AAPL: { ticker: 'AAPL', name: 'Apple Inc.', sec: 'Technology', sub: 'Consumer Electronics', country: 'United States', exchange: 'NASDAQ', currency: 'USD',
+    desc: 'Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories worldwide. The company offers iPhone, Mac, iPad, AirPods, Apple TV, Apple Watch, Beats products, HomePod, iPod touch, and other Apple-branded and third-party accessories.',
+    employees: 161000, founded: 1976, ceo: 'Timothy D. Cook',
+    fundamentals: { mc: 2910, pe: 31.2, pb: 50.1, ps: 7.4, eps: 6.07, divY: 0.51, payout: 15.8, beta: 1.28, roe: 1.52, roa: 0.28, gm: 0.45, om: 0.30, npm: 0.25, debtEq: 1.95, currR: 0.99, qckR: 0.90, w52H: 237.23, w52L: 164.08, avgVol: '60.2M' },
+    estimates: { revGrowth: 0.04, epsGrowth: 0.08, targetMean: 215.50, ratings: { strongBuy: 12, buy: 18, hold: 8, sell: 2, strongSell: 0 } },
+  },
+  MSFT: { ticker: 'MSFT', name: 'Microsoft Corp.', sec: 'Technology', sub: 'Software—Infrastructure', country: 'United States', exchange: 'NASDAQ', currency: 'USD',
+    desc: 'Microsoft Corporation develops and supports software, services, devices, and solutions worldwide. Operating segments include Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. The Azure cloud platform is a primary growth driver.',
+    employees: 221000, founded: 1975, ceo: 'Satya Nadella',
+    fundamentals: { mc: 3080, pe: 36.8, pb: 12.4, ps: 13.1, eps: 11.28, divY: 0.72, payout: 26.5, beta: 0.92, roe: 0.39, roa: 0.16, gm: 0.69, om: 0.42, npm: 0.36, debtEq: 0.31, currR: 1.27, qckR: 1.25, w52H: 468.35, w52L: 362.90, avgVol: '21.5M' },
+    estimates: { revGrowth: 0.15, epsGrowth: 0.16, targetMean: 478.20, ratings: { strongBuy: 18, buy: 22, hold: 5, sell: 1, strongSell: 0 } },
+  },
+  NVDA: { ticker: 'NVDA', name: 'NVIDIA Corp.', sec: 'Technology', sub: 'Semiconductors', country: 'United States', exchange: 'NASDAQ', currency: 'USD',
+    desc: 'NVIDIA Corporation provides graphics, compute and networking solutions globally. Operates through Graphics and Compute & Networking segments. Products serve gaming, professional visualization, data center, and automotive markets. Leader in AI accelerator GPUs.',
+    employees: 29600, founded: 1993, ceo: 'Jensen Huang',
+    fundamentals: { mc: 2150, pe: 71.8, pb: 51.2, ps: 35.4, eps: 12.20, divY: 0.03, payout: 1.4, beta: 1.68, roe: 1.15, roa: 0.55, gm: 0.74, om: 0.55, npm: 0.49, debtEq: 0.22, currR: 4.17, qckR: 3.38, w52H: 974.00, w52L: 462.38, avgVol: '42.8M' },
+    estimates: { revGrowth: 0.81, epsGrowth: 1.05, targetMean: 1050.00, ratings: { strongBuy: 28, buy: 16, hold: 4, sell: 0, strongSell: 0 } },
+  },
+  GOOGL: { ticker: 'GOOGL', name: 'Alphabet Inc.', sec: 'Communication', sub: 'Internet Content & Information', country: 'United States', exchange: 'NASDAQ', currency: 'USD',
+    desc: 'Alphabet Inc. provides various products and platforms in the United States, EMEA, APAC, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. Includes Search, YouTube, Android, Maps, Gmail, and Cloud.',
+    employees: 182502, founded: 1998, ceo: 'Sundar Pichai',
+    fundamentals: { mc: 2200, pe: 26.4, pb: 7.1, ps: 6.4, eps: 6.76, divY: 0.0, payout: 0, beta: 1.05, roe: 0.27, roa: 0.18, gm: 0.57, om: 0.30, npm: 0.24, debtEq: 0.10, currR: 2.10, qckR: 2.05, w52H: 191.75, w52L: 102.21, avgVol: '23.4M' },
+    estimates: { revGrowth: 0.12, epsGrowth: 0.14, targetMean: 195.50, ratings: { strongBuy: 21, buy: 24, hold: 6, sell: 1, strongSell: 0 } },
+  },
+  TSLA: { ticker: 'TSLA', name: 'Tesla Inc.', sec: 'Consumer Disc.', sub: 'Auto Manufacturers', country: 'United States', exchange: 'NASDAQ', currency: 'USD',
+    desc: 'Tesla, Inc. designs, develops, manufactures, sells, and leases electric vehicles and energy generation and storage systems. Operates through Automotive and Energy Generation and Storage segments. Brands include Model S, 3, X, Y, Cybertruck, Semi.',
+    employees: 140473, founded: 2003, ceo: 'Elon Musk',
+    fundamentals: { mc: 565, pe: 42.8, pb: 8.1, ps: 5.8, eps: 4.16, divY: 0.0, payout: 0, beta: 2.31, roe: 0.20, roa: 0.10, gm: 0.18, om: 0.08, npm: 0.07, debtEq: 0.18, currR: 1.84, qckR: 1.10, w52H: 299.29, w52L: 138.80, avgVol: '88.2M' },
+    estimates: { revGrowth: 0.02, epsGrowth: -0.20, targetMean: 195.20, ratings: { strongBuy: 8, buy: 12, hold: 18, sell: 8, strongSell: 4 } },
+  },
+};
